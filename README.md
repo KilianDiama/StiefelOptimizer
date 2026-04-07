@@ -1,3 +1,5 @@
+⚡ Engineered by Kiliandiama | The Diama Protocol [10/10] | All rights reserved.
+
 StiefelOptimizer v12 🚀
 
 StiefelOptimizer v12 is a high-performance Riemannian optimization algorithm designed for large-scale optimization on the Stiefel manifold St(n, p). It combines geometric correctness with extreme computational efficiency, targeting problems where orthogonality constraints are essential (e.g., PCA, subspace learning, dimensionality reduction, and neural representation learning).
